@@ -1,0 +1,47 @@
+*{box-sizing:border-box}html{color-scheme:dark;scroll-behavior:smooth;scroll-padding-top:22px;--lime:#cdff45;--line:#303332}
+body{margin:0;background:#0b0c0d;color:#f6f7f4;font:16px/1.65 system-ui,sans-serif}
+.wrap{width:min(1110px,calc(100% - 72px));margin:auto}
+a{color:var(--lime);text-underline-offset:4px}a:focus-visible,summary:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+.skip{position:absolute;top:-80px;background:black}.skip:focus{top:0}
+header{border-bottom:1px solid var(--line)}
+header .wrap,footer,.brand,nav,.hero{display:flex;align-items:center;justify-content:space-between}
+header .wrap{min-height:82px;gap:12px}
+.brand{gap:9px;color:white;text-decoration:none;font-size:21px;font-weight:600;letter-spacing:-.7px}
+i{width:23px;height:23px;border-radius:50%;background:radial-gradient(circle at 72% 26%,#0b0c0d 49%,transparent 51%),linear-gradient(45deg,var(--lime),white)}
+nav{padding:4px;background:#1c1e1f;border-radius:30px}
+nav a{font-size:14px;padding:9px 18px;color:#ccc;text-decoration:none;border-radius:26px}
+nav [aria-current]{background:var(--lime);color:#101309;font-weight:600}
+.hero{position:relative;padding:54px 0;min-height:370px}
+.hero svg{width:30%;max-width:310px;margin-right:4%;background:radial-gradient(#26311b,transparent 68%);animation:drift 7s ease-in-out infinite alternate}
+@keyframes drift{to{transform:rotate(14deg)}}
+small,summary{color:var(--lime);font:600 12px system-ui;letter-spacing:1.5px}
+h1,h2,p{margin:0}h1{font-size:clamp(48px,7.2vw,88px);letter-spacing:-.07em;line-height:1.09;font-weight:550;margin:18px 0}
+em{color:var(--lime);font-style:normal}.hero p{font-size:19px;max-width:510px;color:#bcc1bf}
+.badge{display:inline-block;margin-top:22px;font-size:13px;color:#ced3cb;border:1px solid #40443f;border-radius:24px;padding:5px 12px}
+.glance{font-size:20px}ol{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;list-style:none;padding:0;margin:16px 0 56px}
+li{padding:22px;background:#181a1b;border-radius:19px;color:#e2e6df;font-size:15px}
+li span,h2 span,aside span{display:block;color:var(--lime);font:500 13px/1.5 ui-monospace,monospace}
+li span{margin-bottom:12px}
+.layout{display:grid;grid-template-columns:27% minmax(0,1fr);gap:8%;border-top:1px solid var(--line);padding:36px 0}
+aside{position:sticky;top:24px;align-self:start;max-height:90vh;overflow:auto}
+summary{cursor:pointer;text-transform:uppercase;padding:8px 0 18px}
+aside a,h2{display:flex;align-items:baseline;gap:14px}
+aside a{font-size:14px;line-height:1.4;color:#aeb3ae;text-decoration:none;padding:9px 0}
+aside span{color:#808682}aside a:hover,.current,.current span{color:var(--lime)}
+.info{font-size:14px;color:#acb2ac;overflow-wrap:anywhere}.info strong{color:white}
+section{padding:32px 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(22px,3vw,30px);line-height:1.25;letter-spacing:-.035em;font-weight:550}
+article p{margin-top:16px;color:#c7ccc9;overflow-wrap:anywhere}
+table{border-collapse:collapse;margin-top:20px;font-size:15px;color:#d9ddd7}
+th,td{border:1px solid var(--line);text-align:left;padding:14px;vertical-align:top}
+th{background:#1b1e1e}td:first-child{width:32%}
+footer.wrap{padding:16px 0 40px;font-size:14px;gap:14px;flex-wrap:wrap}
+@media(max-width:759px){
+.wrap{width:calc(100% - 24px)}header .wrap{min-height:68px;gap:4px}.brand{font-size:16px;gap:5px}i{width:17px;height:17px}nav a{padding:10px 7px;font-size:12px}
+.hero{padding:42px 0 30px;min-height:0}.hero svg{position:absolute;top:20px;right:0;width:21%;margin:0}
+h1{font-size:clamp(36px,9.8vw,58px);margin-top:25px}.hero p{font-size:16px}
+ol,.layout{grid-template-columns:1fr;gap:10px}ol{margin-bottom:26px}li{display:flex;gap:14px;padding:16px}
+.layout{padding-top:10px}aside{position:static;max-height:none;border-bottom:1px solid var(--line)}summary{padding:16px 0}
+.info{margin-top:14px}th,td{padding:9px;font-size:14px}h2{gap:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero svg{animation:none}}
+@media print{body,article p,.info,.info strong,a,li,table,td,th{color:black;background:white}header,aside,footer,.hero svg{display:none}.layout{display:block}section{break-inside:avoid}}
